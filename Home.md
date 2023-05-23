@@ -86,22 +86,26 @@ The full physical design is available in the CAD folder on GitHub. The CAD folde
 The whole assembly uses 12 6x2.2mm screw in total. The assembly order is done in main steps. One for the top assembly, one for the bottom assembly and lastly a joining of the two subassemblies.
 ### A: Top shell assembly
 Place controller PCB in place.
-4. 3x screws for controller fastening
-5. Insert and fasten Push button
-6. Place Screen o-ring
-7. place Screen module
-8. 4xScrew to fasten screen module
-9. Connect screen to main board
+
+1. 3x screws for controller fastening
+2. Insert and fasten Push button
+3. Place Screen o-ring
+4. place Screen module
+5. 4xScrew to fasten screen module
+6. Connect screen to main board
 
 ### B: Bottom Shell assembly Place scanner PCB
-10. 2x screws to fasten scanner PCB
-11. Place scanner glass after removing ad- hesive protector
-12. Place o-ring string in groove
+
+7. 2x screws to fasten scanner PCB
+8. Place scanner glass after removing ad- hesive protector
+9. Place o-ring string in groove
 
 ### C: Full assembly
 Align bottom and top shell assemblies
-13. Snap parts in place
-14. 3x screws for fastening
+
+10. Snap parts in place
+11. 3x screws for fastening
+
 Based on the teams experience from tests on prototypes, a full assembly and test if everything is placed correct takes less than 5 minutes. Figure 3.42 shows an exploded view of the assembly, with lines for illus- trating the line of assembly.
 
 ## Manual for use
