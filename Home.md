@@ -29,10 +29,11 @@ When light passes through an absorbing material, the intensity of the light emer
 $I_0 > I$ 
 The transmittance ($T$) of a material exposed to a specific radiation, is described by the fraction of the original light emitted by the material [35]:
 
-$$ T = \frac{I}{I_0}$$
+$$ T = \frac{I}{I_0} $$
 
 $T$ remains relatively constant even if $I_0$ changes, because the emitted radiation is $I$ will increase relatively proportional to $I_0$. Therefore, the transmittance is independent of the actual intensity of the incoming radiation $I_0$, but rather a material constant that can be measured from the ratio of the input and output [35]. The absorbance of a material is the opposite of transmittance, and is described by[35]:
-$$ A= log\frac{I_0}{I}=\frac{1}{T}=-log(T)$$
+
+$$ A= log \frac{I_0}{I} = \frac{1}{T} = -log(T) $$
 
 The Beer-Lambert Law describes the absolute absorbance of a material A is directly dependent on sample thickness b, the absorptivity a and the concentration of the absorbent c, expressed as: [35]
 
