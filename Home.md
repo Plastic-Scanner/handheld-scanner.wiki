@@ -35,9 +35,9 @@ $T$ remains relatively constant even if $I_0$ changes, because the emitted radia
 
 $$ A= log \frac{I_0}{I} = \frac{1}{T} = -log(T) $$
 
-The Beer-Lambert Law describes the absolute absorbance of a material A is directly dependent on sample thickness b, the absorptivity a and the concentration of the absorbent c, expressed as: [35]
+The Beer-Lambert Law describes the absolute absorbance of a material A is directly dependent on sample thickness $b$, the absorptivity $a$ and the concentration of the absorbent $c$, expressed as: [35]
 
-$$ A=a*b*c $$
+$$ A = a * b * c $$
 
 Beer’s law shows that there is a linear relationship between absolute absorbance of a material A, the absorptivity a and the concentration of the absorbent c, if the thickness and radiation wavelength is constant. Furthermore, by using the relative absorbance between measurements, the transmission through a finite thickness of particulate material does not formally represent reflectance due to extinction, as a result of both transmission and reflection being as a function of the thickness [35], [36]. This enables the scanner to use the relative transmittance to identify polymers based on the material specific molar extinction a and the concentration of the absorbent [37], [38].
 
